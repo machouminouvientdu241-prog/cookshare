@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>CookShare - Publier</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>CookShare</h1>
+<nav>
+<a href="index.html">Accueil</a>
+<a href="publish.html">Publier</a>
+<a href="galerie.html">Galerie</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main>
+
+<h2>Connexion / Mini-compte</h2>
+<label>Votre pseudo :</label>
+<input type="text" id="currentUser" placeholder="Entrez votre pseudo">
+<button id="loginBtn">Se connecter</button>
+
+<h2>Publier une recette</h2>
+
+<label>Nom du plat :</label>
+<input type="text" id="name">
+
+<label>Origine :</label>
+<input type="text" id="origin">
+
+<label>Ingrédients (1 par ligne) :</label>
+<textarea id="ingredients"></textarea>
+
+<label>Histoire du plat :</label>
+<textarea id="story"></textarea>
+
+<label>Image (optionnel, URL) :</label>
+<input type="text" id="image">
+
+<button id="publishBtn">Publier</button>
+
+<h2>Mes recettes publiées :</h2>
+<ul id="myRecipeList"></ul>
+</main>
+
+<script src="publish.js" defer></script>
+</body>
+</html>
+<header>
+
+<div class="logo">
+
+<img src="logo.png" alt="CookShare logo">
+
+<h1>CookShare</h1>
+
+</div>
+
+<nav>
+<a href="index.html">Accueil</a>
+<a href="publish.html">Publier</a>
+<a href="galerie.html">Galerie</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>

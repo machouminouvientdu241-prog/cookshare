@@ -1,0 +1,214 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body{
+background:#f6f6f6;
+color:#333;
+line-height:1.6;
+}
+
+/* HEADER */
+header{
+background:#ff6b3d;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+font-size:2.5em;
+margin-bottom:10px;
+}
+
+/* NAVIGATION */
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+/* INTRO */
+#intro{
+background:white;
+padding:30px;
+text-align:center;
+border-bottom:2px solid #eee;
+}
+
+#intro h2{
+margin-bottom:10px;
+color:#ff6b3d;
+}
+
+/* MAIN */
+main{
+max-width:900px;
+margin:30px auto;
+padding:20px;
+background:white;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* TITRES */
+h2{
+margin-bottom:15px;
+color:#444;
+}
+
+/* FORMULAIRE */
+label{
+display:block;
+margin-top:15px;
+font-weight:bold;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+textarea{
+min-height:100px;
+resize:vertical;
+}
+
+/* BOUTONS */
+button{
+margin-top:15px;
+padding:10px 15px;
+border:none;
+border-radius:5px;
+background:#ff6b3d;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#e85a2f;
+}
+
+/* LISTE DES RECETTES */
+ul{
+list-style:none;
+margin-top:20px;
+}
+
+li{
+background:#fafafa;
+padding:20px;
+margin-bottom:20px;
+border-radius:8px;
+border:1px solid #eee;
+}
+
+/* TITRE RECETTE */
+li h3{
+color:#ff6b3d;
+margin-bottom:10px;
+}
+
+/* IMAGE */
+li img{
+margin-top:10px;
+border-radius:6px;
+max-width:100%;
+}
+
+/* INGREDIENTS */
+li ul{
+margin-top:10px;
+padding-left:20px;
+}
+
+li ul li{
+background:none;
+border:none;
+padding:3px 0;
+}
+
+/* BOUTONS RECETTE */
+li button{
+margin-right:10px;
+margin-top:10px;
+}
+
+/* SUPPRIMER */
+li button:last-child{
+background:#e63946;
+}
+
+li button:last-child:hover{
+background:#c92f3a;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+margin-top:40px;
+background:#222;
+color:white;
+}
+.logo{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+}
+
+.logo img{
+width:60px;
+height:auto;
+}
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:60px;
+}
+header {
+  background: #ff6b3d;
+  color: white;
+  padding: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.logo img {
+  width: 60px;
+  height: auto;
+}
+
+header h1 {
+  font-size: 2.5em;
+}
